@@ -1,0 +1,66 @@
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Set background color for the whole page */
+body {
+    background-color: #e6f0ff;  /* soft light blue */
+    font-family: Georgia, serif;
+    color: #333;
+}
+
+/* Style the header */
+header {
+    background-color: #1e3a5f;  /* dark navy blue */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Style the section */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Style the headings */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #1e3a5f;
+}
+
+/* Style the paragraphs */
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Style the list */
+ul {
+    list-style: square;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Style images */
+img {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
